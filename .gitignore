@@ -1,0 +1,9 @@
+# Rust stuff
+/target
+
+# IntelliJ stuff
+*.iml
+.idea/
+
+# vi stuff
+.*.swp
